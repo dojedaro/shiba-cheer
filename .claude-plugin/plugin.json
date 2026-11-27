@@ -1,0 +1,11 @@
+{
+  "name": "shiba-cheer",
+  "version": "0.2.0",
+  "description": "A cartoon Shiba Inu pops up in its own window when Claude Code finishes a long reply, with a one-line summary of what that session did",
+  "author": { "name": "Daniel Ojeda", "url": "https://github.com/dojedaro" },
+  "homepage": "https://github.com/dojedaro/shiba-cheer",
+  "repository": "https://github.com/dojedaro/shiba-cheer",
+  "license": "MIT",
+  "keywords": ["notification", "fun", "shiba", "windows"],
+  "types": "./types/index.d.ts"
+}

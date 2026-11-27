@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="fur" cx="50%" cy="40%" r="65%">
+      <stop offset="0" stop-color="#F7A54A"/>
+      <stop offset="1" stop-color="#E07B24"/>
+    </radialGradient>
+    <linearGradient id="tongue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A9B"/>
+      <stop offset="1" stop-color="#F0607A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sparkles -->
+  <g fill="#FFD23F" stroke="#3B2314" stroke-width="4" stroke-linejoin="round">
+    <path d="M52 92 L60 110 L78 118 L60 126 L52 144 L44 126 L26 118 L44 110 Z"/>
+    <path d="M346 60 L352 74 L366 80 L352 86 L346 100 L340 86 L326 80 L340 74 Z"/>
+    <path d="M356 250 L361 261 L372 266 L361 271 L356 282 L351 271 L340 266 L351 261 Z"/>
+  </g>
+
+  <!-- body -->
+  <path d="M110 330 Q100 260 150 245 L250 245 Q300 260 290 330 Q290 380 200 382 Q110 380 110 330 Z"
+        fill="url(#fur)" stroke="#3B2314" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M160 262 Q200 250 240 262 Q256 320 200 360 Q144 320 160 262 Z" fill="#FFF4E2"/>
+
+  <!-- ears -->
+  <path d="M96 150 L84 46 Q86 34 98 40 L176 104 Z" fill="url(#fur)" stroke="#3B2314" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M106 130 L100 66 L154 108 Z" fill="#FFD9C2"/>
+  <path d="M304 150 L316 46 Q314 34 302 40 L224 104 Z" fill="url(#fur)" stroke="#3B2314" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M294 130 L300 66 L246 108 Z" fill="#FFD9C2"/>
+
+  <!-- head -->
+  <path d="M200 80 C292 80 336 132 330 190 C324 252 270 276 200 276 C130 276 76 252 70 190 C64 132 108 80 200 80 Z"
+        fill="url(#fur)" stroke="#3B2314" stroke-width="7"/>
+  <!-- cream mask -->
+  <path d="M200 150 C236 150 262 170 296 188 C306 226 272 266 200 268 C128 266 94 226 104 188 C138 170 164 150 200 150 Z"
+        fill="#FFF4E2"/>
+  <!-- eyebrow dots -->
+  <ellipse cx="150" cy="132" rx="11" ry="7" fill="#FFF4E2"/>
+  <ellipse cx="250" cy="132" rx="11" ry="7" fill="#FFF4E2"/>
+
+  <!-- happy closed eyes -->
+  <g stroke="#3B2314" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M128 172 Q148 150 168 172"/>
+    <path d="M232 172 Q252 150 272 172"/>
+  </g>
+
+  <!-- blush -->
+  <ellipse cx="124" cy="210" rx="20" ry="12" fill="#FF8FA3" opacity="0.7"/>
+  <ellipse cx="276" cy="210" rx="20" ry="12" fill="#FF8FA3" opacity="0.7"/>
+
+  <!-- nose -->
+  <path d="M184 190 Q200 182 216 190 Q214 204 200 208 Q186 204 184 190 Z" fill="#3B2314"/>
+  <ellipse cx="194" cy="191" rx="5" ry="3" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- open smile + tongue -->
+  <path d="M168 218 Q184 232 200 214 Q216 232 232 218 Q228 252 200 254 Q172 252 168 218 Z"
+        fill="#7A2E2E" stroke="#3B2314" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M182 238 Q200 226 218 238 Q216 256 200 256 Q184 256 182 238 Z" fill="url(#tongue)"/>
+  <path d="M200 236 v14" stroke="#D44A63" stroke-width="3" stroke-linecap="round"/>
+  <!-- waving paw -->
+  <g transform="translate(34 52) rotate(-14 300 250)">
+    <path d="M272 268 Q262 200 300 178 Q338 172 336 214 Q332 252 300 276 Z"
+          fill="url(#fur)" stroke="#3B2314" stroke-width="7" stroke-linejoin="round"/>
+    <ellipse cx="308" cy="196" rx="20" ry="16" fill="#FFF4E2"/>
+    <path d="M296 186 v10 M308 183 v12 M320 186 v10" stroke="#3B2314" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- motion lines -->
+  <g transform="translate(14 40)" stroke="#3B2314" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M348 168 q14 10 10 28"/>
+    <path d="M362 150 q20 16 16 42"/>
+  </g>
+
+</svg>

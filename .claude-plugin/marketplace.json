@@ -1,0 +1,11 @@
+{
+  "name": "shiba-cheer",
+  "owner": { "name": "Daniel Ojeda", "url": "https://github.com/dojedaro" },
+  "plugins": [
+    {
+      "name": "shiba-cheer",
+      "source": "./",
+      "description": "A cartoon Shiba Inu pops up when Claude Code finishes a long reply, telling you which session is done"
+    }
+  ]
+}
