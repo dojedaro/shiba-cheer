@@ -1,5 +1,7 @@
 # shiba-cheer 🐕
 
+[![CI](https://github.com/dojedaro/shiba-cheer/actions/workflows/ci.yml/badge.svg)](https://github.com/dojedaro/shiba-cheer/actions/workflows/ci.yml)
+
 A [Claude Code](https://claude.com/claude-code) mod. When Claude finishes a long reply, a cartoon Shiba Inu pops up in a small window in the corner of your screen to say so.
 
 <p align="center"><img src="assets/shiba.png" width="220" alt="A cartoon Shiba Inu with happy closed eyes, waving a paw"></p>
